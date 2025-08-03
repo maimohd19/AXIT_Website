@@ -1,0 +1,88 @@
+.sub-list-section {
+  padding: 5% 0;
+  margin-left: 0%;
+}
+
+.sub-image {
+  width: 35%;
+  vertical-align: top;
+  padding-left: 1%;
+}
+
+.sub-image img {
+  width: 100%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.sub-content {
+    width: 60%;
+    vertical-align: top;
+    padding-left: 12%;
+}
+
+.sub-content h2 {
+  font-size: 31px;
+  color: #222;
+  margin-bottom: 2%;
+}
+
+.sub-content hr {
+  width: 10%;
+  height: 3px;
+  border: none;
+  margin-bottom: 4%;
+}
+
+.sub-content p {
+  font-size: 21px;
+  color: #666;
+  margin-bottom: 5%;
+}
+
+.sub-item {
+  margin-bottom: 5%;
+}
+
+.icon {
+  text-align: center;
+}
+
+.icon i {
+    font-size: 28px;
+    color: #f37020;
+    border: 4px solid #f37020;
+    border-radius: 50%;
+    padding: 10% 0;
+    width: 50px;
+    height: 50px;
+}
+
+.text {
+  width: 85%;
+  vertical-align: top;
+}
+
+.text h4 {
+  font-size: 25px;
+  margin-bottom: 1%;
+  color: #333;
+}
+
+.text p {
+  font-size: 18px;
+  color: #666;
+}
+
+.clear {
+  clear: both;
+}
+
+
+.sub-content2{
+  padding-left: 1%;
+  width: 49%;
+}
+.sub-image2{
+  padding-left: 4%;
+  width: 50%;
+}

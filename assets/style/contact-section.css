@@ -1,0 +1,68 @@
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-section .title {
+    font-size: 47px;
+    margin-bottom: 1%;
+}
+.contact-section .subtitle {
+  font-size: 20px;
+  color: #888;
+  margin-bottom: 5%;
+}
+
+.form-container {
+    width: 80%;  
+    margin: 0 auto;
+    text-align: left;
+}
+
+.left-inputs,
+.right-textarea {
+  width: 48%;
+  float: left;
+}
+
+.left-inputs input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 7%;
+  font-size: 22px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+}
+
+.right-textarea textarea {
+  width: 90%;
+  height: 226px;
+  padding: 10px;
+  font-size: 22px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  resize: none;
+  outline: none;
+}
+.textarea{
+    margin-left: 4%;
+}
+.button-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.button-wrapper button {
+  color: white;
+  border: none;
+  padding: 1% 2%;
+  font-size: 25px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-wrapper button:hover {
+  background: #e67e22;
+}

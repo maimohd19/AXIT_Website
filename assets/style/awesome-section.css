@@ -1,0 +1,56 @@
+.awesome-section {
+  padding:3% 0 5%  0;
+  text-align: center;
+}
+
+.awesome-section h2 {
+  font-size: 54px;
+  color: #222;
+  margin-bottom: 1%;
+}
+
+.hr {
+  width: 5%;
+  height: 3px;
+  border: none;
+  margin: 1% auto 2% auto;
+}
+
+.section-desc {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 5%;
+}
+
+.feature {
+  width: 28%;
+  vertical-align: top;
+  margin: 0 2%;
+  text-align: center;
+}
+
+.icon {
+  margin-bottom: 10%;
+}
+
+.feature h3 {
+  font-size: 27px;
+  margin-bottom: 5%;
+  color: #333;
+  font-weight: bold;
+}
+
+.feature p {
+  font-size: 20px;
+  color: #666;
+}
+
+.featureIcon i{
+  font-size: 50px;
+  padding-top: 25%;
+  width: 100px;
+  height: 100px;
+}
+.clear {
+  clear: both;
+}

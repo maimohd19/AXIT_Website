@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.pricing-section {
+  text-align: center;
+  padding: 3% 2%;
+}
+
+.title {
+    font-size: 45px;
+    font-weight: lighter;
+    margin-bottom: 2%;
+}
+
+.subtitle {
+  font-size: 25px;
+  color: #888;
+  margin-bottom: 5%;
+}
+
+.pricing-container {
+  width: 84%;
+  margin: 0 auto;
+}
+
+.pricing-box {
+  width: 30%;
+  background: white;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.pricing-header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.pricing-price {
+    background: #333;
+    color: white;
+    padding: 3% 0;
+    font-size: 85px;
+    font-weight: 900;
+    position: relative;
+}
+
+.pricing-price span {
+  font-size: 47px;
+  position: relative;
+  top: -20px;
+}
+
+.payment-type {
+  font-size: 21px;
+  margin-top: 10px;
+  color: #ccc;
+}
+
+.highlight-bar {
+  height: 10px;
+}
+
+.highlight-bar.orange {
+  color: white;
+  font-weight: bold;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.popular {
+  z-index: 2;
+  min-height: 640px; 
+  margin: 0 3%;
+}
+ .popular .highlight-bar.orange{
+    color: white;
+    font-weight: bold;
+    padding: 8% 0;
+    font-size: 19px;
+}
+.features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.features li {
+  padding: 6% 4%;
+  font-size: 20px;
+  color: #868686;
+  border-top: 1px solid #eee;
+}

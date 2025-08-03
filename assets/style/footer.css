@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.block{
+  display: block;
+}
+.container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.social-media {
+  padding: 1% 0;
+  text-align: center;
+}
+
+.social-left {
+  width: 45%;
+  text-align: left;
+  vertical-align: top;
+}
+
+.social-left h2 {
+  font-size: 45px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.social-left p {
+  font-size: 25px;
+  color: #666;
+}
+
+.social-icons {
+  width: 50%;
+  vertical-align: top;
+}
+
+.icon-links {
+  list-style: none;
+  padding: 3% 1% 1% 1%;
+  margin: 0;
+}
+
+.icon-links li {
+  margin: 0 3%;
+}
+
+.social-icons i {
+  font-size: 70px;
+  color: #adadad;
+  padding: 1%;
+  margin: 0 5%;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  color: rgb(218, 163, 63);
+  transform: scale(1.1);
+}
+
+.clear {
+  clear: both;
+}
+
+/* ---------lastFooter--------------- */
+.lastFooter {
+  padding: 0;
+  background-color: black;
+}
+.lastFooter .social-icons{
+  width: 100%;
+  justify-content: center;
+}
+.lastFooter .social-icons ul{
+  padding: 0;
+  margin-bottom: 1%;
+}
+.lastFooter .social-icons li{
+  margin: 0 1%;
+}
+.lastFooter .social-icons i{
+  font-size: 30px;
+  color:white ;
+}
+.lastFooter .social-left{
+  width: 100%;
+  text-align: center;
+}
